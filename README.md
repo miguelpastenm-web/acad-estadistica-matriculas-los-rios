@@ -40,6 +40,12 @@ Fuente: elaboración propia a partir de la base publicada por el Ministerio de E
 
 Basado en un trabajo universitario de Miguel Pasten, reorganizado después de la entrega.
 
+## Versiones
+
+- [v1.0.0](https://github.com/miguelpastenm-web/acad-estadistica-matriculas-los-rios/releases/tag/v1.0.0): trabajo universitario, con la planilla del curso (22.563 registros).
+- [v2.0.0](https://github.com/miguelpastenm-web/acad-estadistica-matriculas-los-rios/releases/tag/v2.0.0): base oficial completa (27.571 registros), preparación reproducible y conclusiones revisadas.
+- [v2.0.1](https://github.com/miguelpastenm-web/acad-estadistica-matriculas-los-rios/releases/tag/v2.0.1): historial de versiones en este README.
+
 ## Licencia
 
 [MIT](LICENSE)
