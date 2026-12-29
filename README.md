@@ -64,13 +64,15 @@ Cada notebook explica sus cálculos y conclusiones:
 
 ## Equipo
 
-Trabajo individual de **Miguel Pasten**. Nació como trabajo universitario y se reorganizó después de la entrega.
+Proyecto académico, Ingeniería en Informática, Duoc UC.
+
+Trabajo individual de **Miguel Pasten**, reorganizado después de la entrega.
 
 ## Versiones
 
 | Versión | Qué es |
 |---|---|
-| [v1.0.0](https://github.com/miguelpastenm-web/acad-estadistica-matriculas-los-rios/releases/tag/v1.0.0) | Trabajo universitario, con la planilla del curso (22.563 registros) |
+| [v1.0.0](https://github.com/miguelpastenm-web/acad-estadistica-matriculas-los-rios/releases/tag/v1.0.0) | Trabajo académico, con la planilla del curso (22.563 registros) |
 | [v2.0.0](https://github.com/miguelpastenm-web/acad-estadistica-matriculas-los-rios/releases/tag/v2.0.0) | Base oficial completa (27.571 registros), preparación reproducible y conclusiones revisadas |
 | [v2.0.1](https://github.com/miguelpastenm-web/acad-estadistica-matriculas-los-rios/releases/tag/v2.0.1) | Historial de versiones en el README |
 | [v2.0.2](https://github.com/miguelpastenm-web/acad-estadistica-matriculas-los-rios/releases/tag/v2.0.2) | README con tecnologías, equipo y próximo paso |
